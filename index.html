@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
+<title>TrueValue — Precision Reversible Calculator</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page">
+
+  <header class="hero">
+    <div class="eyebrow">PRECISION ARITHMETIC</div>
+    <h1>True<span>Value</span></h1>
+    <p class="tagline">Divide any number, then multiply the result by the same divisor — you get the exact original back, not a rounded-off guess. The display rounds. The math underneath never does.</p>
+  </header>
+
+  <div class="calc-wrap">
+    <div class="calc-card">
+      <div class="display">
+        <div class="display-value" id="display">0</div>
+        <div class="verify-badge" id="verifyBadge"><span class="icon">⟲</span><span id="verifyText"></span></div>
+      </div>
+
+      <div class="keypad" id="keypad">
+        <button class="key func" data-action="clear">C</button>
+        <button class="key func" data-action="back">⌫</button>
+        <button class="key op" data-action="percent">%</button>
+        <button class="key op" data-action="op" data-op="÷">÷</button>
+
+        <button class="key" data-action="digit" data-digit="7">7</button>
+        <button class="key" data-action="digit" data-digit="8">8</button>
+        <button class="key" data-action="digit" data-digit="9">9</button>
+        <button class="key op" data-action="op" data-op="×">×</button>
+
+        <button class="key" data-action="digit" data-digit="4">4</button>
+        <button class="key" data-action="digit" data-digit="5">5</button>
+        <button class="key" data-action="digit" data-digit="6">6</button>
+        <button class="key op" data-action="op" data-op="−">−</button>
+
+        <button class="key" data-action="digit" data-digit="1">1</button>
+        <button class="key" data-action="digit" data-digit="2">2</button>
+        <button class="key" data-action="digit" data-digit="3">3</button>
+        <button class="key op" data-action="op" data-op="+">+</button>
+
+        <button class="key func" data-action="sign">±</button>
+        <button class="key" data-action="digit" data-digit="0">0</button>
+        <button class="key" data-action="decimal">.</button>
+        <button class="key equals" data-action="equals">=</button>
+      </div>
+    </div>
+  </div>
+
+  <section class="explainer">
+    <h2>How it stays exact</h2>
+    <div class="explainer-grid">
+      <div class="explain-card">
+        <div class="num">01</div>
+        <h3>Full precision, kept quietly</h3>
+        <p>Every result is stored internally at full floating-point precision — around 15 significant digits — even though the screen only shows a few decimals.</p>
+      </div>
+      <div class="explain-card">
+        <div class="num">02</div>
+        <h3>Only the display rounds</h3>
+        <p>What you see, like 33.333333333, is a rounded view. The next calculation always uses the unrounded value sitting behind it, so no precision leaks out.</p>
+      </div>
+      <div class="explain-card">
+        <div class="num">03</div>
+        <h3>Reversal, verified live</h3>
+        <p>Divide by a number, then multiply by the same number right after — TrueValue checks the round trip and flags it with a gold "exact match" badge.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>TrueValue — a precision-preserving calculator</footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
